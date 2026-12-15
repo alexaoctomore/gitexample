@@ -1,0 +1,21 @@
+{
+  "name": "gitexample",
+  "version": "1.0.0",
+  "description": "# Adding a heding",
+  "main": "hello.js",
+  "scripts": {
+    "run": "node index.js", 
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexaoctomore/gitexample.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/alexaoctomore/gitexample/issues"
+  },
+  "homepage": "https://github.com/alexaoctomore/gitexample#readme"
+}
